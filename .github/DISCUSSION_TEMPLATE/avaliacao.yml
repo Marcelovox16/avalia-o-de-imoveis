@@ -1,0 +1,38 @@
+title: "[Avaliação] "
+labels: ["avaliacao"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este espaço para discussões sobre avaliações de imóveis.
+  - type: input
+    id: endereco
+    attributes:
+      label: Endereço do Imóvel
+      placeholder: "Ex: Rua das Flores, 123 - São Paulo, SP"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de Imóvel
+      options:
+        - Residencial - Casa
+        - Residencial - Apartamento
+        - Comercial
+        - Terreno
+        - Rural
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição
+      placeholder: "Descreva as características do imóvel..."
+    validations:
+      required: true
+  - type: textarea
+    id: duvidas
+    attributes:
+      label: Dúvidas ou Comentários
+      placeholder: "Alguma dúvida sobre a avaliação?"

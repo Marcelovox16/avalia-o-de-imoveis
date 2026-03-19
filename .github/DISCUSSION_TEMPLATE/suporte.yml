@@ -1,0 +1,24 @@
+title: "[Suporte] "
+labels: ["suporte"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Precisa de ajuda? Use este formulário para entrar em contato.
+  - type: textarea
+    id: problema
+    attributes:
+      label: Descreva seu problema ou dúvida
+      placeholder: "Como posso te ajudar?"
+    validations:
+      required: true
+  - type: dropdown
+    id: urgencia
+    attributes:
+      label: Urgência
+      options:
+        - Baixa
+        - Média
+        - Alta
+    validations:
+      required: true
